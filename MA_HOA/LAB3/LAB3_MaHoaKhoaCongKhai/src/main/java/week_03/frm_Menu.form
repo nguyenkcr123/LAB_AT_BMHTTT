@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3" />
+    <Property name="title" type="java.lang.String" value="LAB 3 - Mã hóa khóa công khai" />
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_AutoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_GenerateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_GenerateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_LayoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_VariablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_VariablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_title" min="450" pref="650" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_subtitle" min="450" pref="650" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="btn_rsa" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="btn_ecc" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="btn_hybrid" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="btn_ecdsa" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="btn_sql" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="btn_history" min="319" pref="319" max="319" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_console" min="450" pref="650" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="20" pref="20" max="20" attributes="0" />
+          <Component id="lbl_title" min="39" pref="39" max="39" attributes="0" />
+          <EmptySpace min="1" pref="1" max="1" attributes="0" />
+          <Component id="lbl_subtitle" min="21" pref="21" max="21" attributes="0" />
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="btn_rsa" min="34" pref="34" max="34" attributes="0" />
+            <Component id="btn_ecc" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="btn_hybrid" min="34" pref="34" max="34" attributes="0" />
+            <Component id="btn_ecdsa" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="btn_sql" min="34" pref="34" max="34" attributes="0" />
+            <Component id="btn_history" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Component id="lbl_console" min="26" pref="26" max="26" attributes="0" />
+          <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component name="lbl_title" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Mã hóa khóa công khai" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="26" style="1" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component name="lbl_subtitle" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="LAB 3  ·  An toàn và bảo mật thông tin" />
+      </Properties>
+    </Component>
+    <Component name="btn_rsa" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="3.2  RSA" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_rsaActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_ecc" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="3.3  ECC" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_eccActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_hybrid" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="3.4  RSA + AES" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_hybridActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_ecdsa" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="3.5  Chữ ký ECDSA" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_ecdsaActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_sql" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Kết nối SQL Server" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_sqlActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_history" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Xem lịch sử" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_historyActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="lbl_console" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bài 3.1  ·  Chạy RSADemo.java bằng Run File trong NetBeans." />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

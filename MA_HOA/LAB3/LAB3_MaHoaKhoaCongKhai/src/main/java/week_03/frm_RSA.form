@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="RSA Cipher" />
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_AutoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_GenerateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_GenerateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_LayoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_VariablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_VariablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_title" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_subtitle" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_bits" min="109" pref="109" max="109" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="cbo_bits" min="85" pref="85" max="85" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="btn_generate" min="138" pref="138" max="138" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="lbl_keyinfo" min="375" pref="375" max="375" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_plaintext" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="scroll_plaintext" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_ciphertext" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="scroll_ciphertext" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="btn_encrypt" min="112" pref="112" max="112" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Component id="btn_decrypt" min="112" pref="112" max="112" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+        <Group type="102" attributes="0">
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+          <Component id="lbl_status" min="450" pref="760" max="32767" attributes="0" />
+          <EmptySpace min="22" pref="22" max="22" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="20" pref="20" max="20" attributes="0" />
+          <Component id="lbl_title" min="39" pref="39" max="39" attributes="0" />
+          <EmptySpace min="1" pref="1" max="1" attributes="0" />
+          <Component id="lbl_subtitle" min="21" pref="21" max="21" attributes="0" />
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="lbl_bits" min="20" pref="20" max="20" attributes="0" />
+            <Component id="cbo_bits" min="32" pref="32" max="32" attributes="0" />
+            <Component id="btn_generate" min="34" pref="34" max="34" attributes="0" />
+            <Component id="lbl_keyinfo" min="29" pref="29" max="29" attributes="0" />
+          </Group>
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Component id="lbl_plaintext" min="20" pref="20" max="20" attributes="0" />
+          <EmptySpace min="3" pref="3" max="3" attributes="0" />
+          <Component id="scroll_plaintext" min="75" pref="75" max="75" attributes="0" />
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Component id="lbl_ciphertext" min="20" pref="20" max="20" attributes="0" />
+          <EmptySpace min="3" pref="3" max="3" attributes="0" />
+          <Component id="scroll_ciphertext" min="110" pref="110" max="110" attributes="0" />
+          <EmptySpace min="9" pref="9" max="9" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="btn_encrypt" min="34" pref="34" max="34" attributes="0" />
+            <Component id="btn_decrypt" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <EmptySpace min="7" pref="7" max="7" attributes="0" />
+          <Component id="lbl_status" min="29" pref="29" max="29" attributes="0" />
+          <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component name="lbl_title" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Mã hóa RSA" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="26" style="1" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component name="lbl_subtitle" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="RSA-OAEP  ·  SHA-256 và MGF1-SHA256" />
+      </Properties>
+    </Component>
+    <Component name="lbl_bits" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Kích thước khóa" />
+      </Properties>
+    </Component>
+    <Component name="cbo_bits" class="javax.swing.JComboBox">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="2">
+            <StringItem index="0" value="2048" />
+            <StringItem index="1" value="3072" />
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+      </AuxValues>
+    </Component>
+    <Component name="btn_generate" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Generate Keys" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_generateActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="lbl_keyinfo" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Chưa có khóa" />
+      </Properties>
+    </Component>
+    <Component name="lbl_plaintext" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bản rõ (UTF-8)" />
+      </Properties>
+    </Component>
+    <Container name="scroll_plaintext" class="javax.swing.JScrollPane">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component name="txt_plaintext" class="javax.swing.JTextArea">
+          <Properties>
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="wrapStyleWord" type="boolean" value="true" />
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" size="14" style="0" />
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component name="lbl_ciphertext" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bản mã (Base64)" />
+      </Properties>
+    </Component>
+    <Container name="scroll_ciphertext" class="javax.swing.JScrollPane">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component name="txt_ciphertext" class="javax.swing.JTextArea">
+          <Properties>
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="wrapStyleWord" type="boolean" value="false" />
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Monospaced" size="14" style="0" />
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component name="btn_encrypt" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Encrypt" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_encryptActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="btn_decrypt" class="javax.swing.JButton">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Decrypt" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_decryptActionPerformed" />
+      </Events>
+    </Component>
+    <Component name="lbl_status" class="javax.swing.JLabel">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bấm Generate Keys để bắt đầu." />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
