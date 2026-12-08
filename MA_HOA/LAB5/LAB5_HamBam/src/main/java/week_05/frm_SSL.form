@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="LAB 5.4 | Chứng chỉ X.509" />
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_AutoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_GenerateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_GenerateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_LayoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_VariablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_VariablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0"><Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_title" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_note" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_cn" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_cn" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="lbl_o" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_o" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_ou" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_ou" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="lbl_l" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_l" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_st" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_st" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="lbl_c" min="38" pref="38" max="38" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="txt_c" min="72" pref="397" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="btn_generate" min="142" pref="142" max="142" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_open" min="153" pref="153" max="153" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_save" min="120" pref="120" max="120" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_info" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="scroll_txt_info" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_pem" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="scroll_txt_certificate" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_status" min="72" pref="900" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group></Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0"><Group type="102" attributes="0"><EmptySpace min="15" pref="15" max="15" attributes="0" /><Component id="lbl_title" min="39" pref="39" max="39" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_note" min="23" pref="23" max="23" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="lbl_cn" min="26" pref="26" max="26" attributes="0" /><Component id="txt_cn" min="33" pref="33" max="33" attributes="0" /><Component id="lbl_o" min="26" pref="26" max="26" attributes="0" /><Component id="txt_o" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="lbl_ou" min="26" pref="26" max="26" attributes="0" /><Component id="txt_ou" min="33" pref="33" max="33" attributes="0" /><Component id="lbl_l" min="26" pref="26" max="26" attributes="0" /><Component id="txt_l" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="lbl_st" min="26" pref="26" max="26" attributes="0" /><Component id="txt_st" min="33" pref="33" max="33" attributes="0" /><Component id="lbl_c" min="26" pref="26" max="26" attributes="0" /><Component id="txt_c" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="btn_generate" min="33" pref="33" max="33" attributes="0" /><Component id="btn_open" min="33" pref="33" max="33" attributes="0" /><Component id="btn_save" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_info" min="24" pref="24" max="24" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="scroll_txt_info" min="65" pref="150" max="32767" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_pem" min="24" pref="24" max="24" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="scroll_txt_certificate" min="65" pref="94" max="32767" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_status" min="25" pref="25" max="25" attributes="0" /><EmptySpace min="17" pref="17" max="17" attributes="0" /></Group></Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lbl_title">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Chứng chỉ X.509 tự ký" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="25" style="1" /></Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor"><Color red="17" green="34" blue="5a" type="rgb" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_note">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="RSA 2048 bit · SHA256withRSA · Hiệu lực 365 ngày" />
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor"><Color red="4c" green="60" blue="78" type="rgb" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_cn">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="CN" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_cn">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="lab5.local" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_o">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="O" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_o">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Trường Đại học" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_ou">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="OU" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_ou">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Khoa CNTT" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_l">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="L" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_l">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Hồ Chí Minh" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_st">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ST" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_st">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Hồ Chí Minh" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_c">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="C" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_c">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="VN" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_generate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tạo chứng chỉ" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_generateActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_open">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Mở và kiểm tra…" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_openActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_save">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Lưu PEM…" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_saveActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_info">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Thông tin và vân tay chứng chỉ" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="14" style="1" /></Property>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_txt_info">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_info">
+      <Properties>
+        <Property name="editable" type="boolean" value="false" />
+        <Property name="rows" type="int" value="8" />
+        <Property name="lineWrap" type="boolean" value="true" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Monospaced" size="13" style="0" /></Property>
+      </Properties>
+    </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_pem">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nội dung PEM" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="14" style="1" /></Property>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_txt_certificate">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_certificate">
+      <Properties>
+        <Property name="editable" type="boolean" value="false" />
+        <Property name="rows" type="int" value="5" />
+        <Property name="lineWrap" type="boolean" value="true" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Monospaced" size="13" style="0" /></Property>
+      </Properties>
+    </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_status">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tạo chứng chỉ mới hoặc mở tệp PEM / CRT để xác minh." />
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor"><Color red="4c" green="60" blue="78" type="rgb" /></Property>
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

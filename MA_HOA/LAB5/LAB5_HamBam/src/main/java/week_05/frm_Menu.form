@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3" />
+    <Property name="title" type="java.lang.String" value="LAB 5 | Hàm băm, chứng chỉ số và BCrypt" />
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_AutoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_GenerateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_GenerateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_LayoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_VariablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_VariablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0"><Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_title" min="72" pref="660" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_hash" min="72" pref="660" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="btn_md5" min="72" pref="213" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_sha" min="72" pref="213" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_file" min="72" pref="213" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_crypto" min="72" pref="660" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="btn_ssl" min="72" pref="325" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_bcrypt" min="72" pref="325" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_sql" min="72" pref="660" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="btn_sql" min="72" pref="325" max="32767" attributes="0" /><EmptySpace min="10" pref="10" max="10" attributes="0" /><Component id="btn_history" min="72" pref="325" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group>
+      <Group type="102" attributes="0"><EmptySpace min="24" pref="24" max="24" attributes="0" /><Component id="lbl_status" min="72" pref="660" max="32767" attributes="0" /><EmptySpace min="24" pref="24" max="24" attributes="0" /></Group></Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0"><Group type="102" attributes="0"><EmptySpace min="15" pref="15" max="15" attributes="0" /><Component id="lbl_title" min="39" pref="39" max="39" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_hash" min="24" pref="24" max="24" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="btn_md5" min="33" pref="33" max="33" attributes="0" /><Component id="btn_sha" min="33" pref="33" max="33" attributes="0" /><Component id="btn_file" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_crypto" min="24" pref="24" max="24" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="btn_ssl" min="33" pref="33" max="33" attributes="0" /><Component id="btn_bcrypt" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_sql" min="24" pref="24" max="24" attributes="0" /><EmptySpace min="6" pref="6" max="6" attributes="0" /><Group type="103" groupAlignment="2" attributes="0"><Component id="btn_sql" min="33" pref="33" max="33" attributes="0" /><Component id="btn_history" min="33" pref="33" max="33" attributes="0" /></Group><EmptySpace min="6" pref="6" max="6" attributes="0" /><Component id="lbl_status" min="25" pref="25" max="25" attributes="0" /><EmptySpace min="17" pref="17" max="17" attributes="0" /></Group></Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lbl_title">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="LAB 5 — Hàm băm, chứng chỉ số và BCrypt" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="25" style="1" /></Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor"><Color red="17" green="34" blue="5a" type="rgb" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_hash">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Hàm băm và kiểm tra toàn vẹn" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="14" style="1" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_md5">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5.1   MD5" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_md5ActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_sha">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5.2   SHA" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_shaActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_file">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5.3   Toàn vẹn tệp" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_fileActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_crypto">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Chứng chỉ và mật khẩu" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="14" style="1" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_ssl">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5.4   Chứng chỉ X.509" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_sslActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_bcrypt">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5.5   BCrypt" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_bcryptActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_sql">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SQL Server" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor"><Font name="Segoe UI" size="14" style="1" /></Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_sql">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Kết nối SQL Server" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_sqlActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_history">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Lịch sử thao tác" />
+      </Properties><Events><EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_historyActionPerformed" /></Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_status">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Kết nối SQL Server để đăng ký tài khoản và lưu lịch sử." />
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor"><Color red="4c" green="60" blue="78" type="rgb" /></Property>
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
